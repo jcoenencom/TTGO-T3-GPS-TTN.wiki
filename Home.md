@@ -2,6 +2,8 @@ Welcome to the TTGO-T3-GPS-TTN wiki!
 
 The project aims at making a device that will provide range information on a TTN gateway installation.
 
+[Home Project Page](https://www.jcoenen.com/projets-informatiques/domotique/lora-the-things-network/end-devices/gps-tracker-ttgo-t3/)
+
 The device will need to:
 
 - Get device geolocation
