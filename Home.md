@@ -1,4 +1,13 @@
 Welcome to the TTGO-T3-GPS-TTN wiki!
 
-To be written ...
+The project aims at making a device that will provide range information on a TTN gateway installation.
+
+The device will need to:
+
+- Get device geolocation
+- register to TTN
+- upload the position data to the gateway
+
+Afterward, the data can be collected by a TTN app and plotted.
+
 
