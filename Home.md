@@ -10,4 +10,11 @@ The device will need to:
 
 Afterward, the data can be collected by a TTN app and plotted.
 
+Current status:
+
+The GPS module is connected and getting data.
+The device can be reload with the firmware via IP/OTA, this is necessary in order to lock the GPS.
+The device can be connected via telnet for getting debug messages.
+
+
 
